@@ -11,4 +11,5 @@ How do you create a subnet ID within an IP address?
 
 * All of the Network ID become 1s and 5 out of the 8 bits become 1s in the subnet masks and then calculate from the original host ID. (Binary Math)
 
+![image](https://user-images.githubusercontent.com/90477092/153898014-7c21359c-45ce-4aa7-aabb-8aac58b480f8.png)
 
