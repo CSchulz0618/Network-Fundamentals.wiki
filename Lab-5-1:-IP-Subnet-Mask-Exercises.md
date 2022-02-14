@@ -1,3 +1,5 @@
+In this lab we learn how to use binary in IP Addresses and find Host and Network IDs and also how to subnet.
+
 How do you convert a single octet within an IP address from decimal to binary?
 
 128, 64, 32, 16, 8, 4, 2, 1
