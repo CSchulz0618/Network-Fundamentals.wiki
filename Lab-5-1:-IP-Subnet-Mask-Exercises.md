@@ -5,10 +5,10 @@ How do you convert a single octet within an IP address from decimal to binary?
 
 How do you find the network and host ID within an IP address?
 
-* The Host ID is the first digits of the IP and the network ID is the rest of the digits afterward.
+* The Network ID is the first digits of the IP that Identifies the network and the host ID is the digits afterward that represents the host.
 
 How do you create a subnet ID within an IP address?
 
-* Get rid of all Host ID 1s and change to 0s and all Network ID become 1s
+* All of the Network ID become 1s and 5 out of the 8 bits become 1s in the subnet masks and then calculate from the original host ID. (Binary Math)
 
 
