@@ -19,6 +19,6 @@ Given a subnet network address, how would you determine...
 
 * Stay between the increment range.
 
-* Lowest Host Address - One above each Sub-Network Address (ex. 33)
+* Lowest Host Address - One above each Sub-Network Address (ex. 1)
 * Highest Host Address - Highest Possible without taking a number from something else (One less than Broadcast Address) (ex. 30)
 
