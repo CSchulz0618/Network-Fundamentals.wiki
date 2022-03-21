@@ -6,7 +6,7 @@ Increments can be different depending on subnet /22 - /30
 
 * Broadcast Address - One less than Increment (ex. starts at 31) (Host ID is all 1s)
 
-* Lowest Host Address - One above each Sub-Network Address (ex. 33)
+* Lowest Host Address - One above each Sub-Network Address (ex. 1)
 
 * Highest Host Address - Highest Possible without taking a number from something else (One less than Broadcast Address) (ex. 30)
 
