@@ -15,3 +15,7 @@ What command do you use to advertise a network?
 How do you view the PDU details of a packet in Simulation Mode?
 
 * Once you are in simulation mode click on the RIP packet and then go to Inbound PDU Details
+
+How do you view the routes in a router's routing table?
+
+* In CLI in the mode with "#" type "show ip route"
