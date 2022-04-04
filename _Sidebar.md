@@ -1,1 +1,0 @@
-Tech Journal 4
