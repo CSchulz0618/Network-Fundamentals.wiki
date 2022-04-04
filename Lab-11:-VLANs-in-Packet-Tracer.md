@@ -1,20 +1,20 @@
 ### 11-1
 
-How do you create a VLAN on a switch?
+**How do you create a VLAN on a switch?**
 
 * Go in to switch config, then go to VLAN Database and make a VLAN number and name then at that number on to a FastEthernet
 
-How do you configure an access port on a switch?
+**How do you configure an access port on a switch?**
 
 * Add the VLAN number on a port
 
-How do you configure a trunk port on a switch?
+**How do you configure a trunk port on a switch?**
 
 * Switch Access to Trunk and then make sure the VLANs you want to use are checked
 
 ### 11-2
 
-What is required for devices on different VLANs to ping each other?
+**What is required for devices on different VLANs to ping each other?**
 
 * Go to Config Tab Fast Ethernet0/4 and change to Trunk
 
