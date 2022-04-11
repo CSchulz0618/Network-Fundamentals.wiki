@@ -30,8 +30,12 @@
 
 **Definition of VLAN**
 
+* Virtual LAN
+
 **Benefits of VLANs**
 
 **VLANs and layer 3**
+
+* Separate Layer 2 Broadcast Domains
 
 **Access vs Trunk Ports**
