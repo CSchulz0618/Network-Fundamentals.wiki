@@ -16,6 +16,8 @@
 
 **IGP vs EGP**
 
+* Interior Gateway Protocols and Exterior Gateway Protocols
+
 **Distance Vector vs. Link State**
 
 **RIPv2 general description of how it works**
