@@ -20,6 +20,8 @@
 
 **Distance Vector vs. Link State**
 
+* Link State is more Advanced over Vector
+
 **RIPv2 general description of how it works**
 
 **RIPv2 general description of how to configure**
