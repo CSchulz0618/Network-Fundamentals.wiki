@@ -5,6 +5,9 @@ In this lab we using a raspberry pi to scan networks in proximity.
 * Unplug HDMI and mouse + keyboard and plug them into raspberry pi and plug pi into computer with micro-usb
 
 **What command do you use to view nearby wireless networks and the channels they operate on?**
+(Need to be connected to a network for it to work)
+
+* sudo iwlist wlan0 scanning |more 
 
 Lab 12 2
 In this lab, we built a wireless network and connected it using a wireless router and a normal router to a webserver.
